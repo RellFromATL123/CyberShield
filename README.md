@@ -1,6 +1,5 @@
 # CyberShield – Cybersecurity Risk Assessment Tool
 
-#### Video Demo: [INSERT PUBLIC OR UNLISTED VIDEO URL HERE]
 
 #### Description
 
