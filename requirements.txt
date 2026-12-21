@@ -1,0 +1,11 @@
+# No third-party pip packages are required (Python 3.10+).
+# Python standard-library modules used by TermProject.py:
+# dataclasses
+# datetime
+# json
+# pathlib
+# re
+# tkinter
+# uuid
+# Optional tests also use unittest, tempfile, and unittest.mock.
+# On some systems, Tkinter must be installed with your Python distribution.

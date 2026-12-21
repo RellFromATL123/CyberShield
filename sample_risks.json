@@ -1,0 +1,52 @@
+[
+  {
+    "risk_id": "demo-001",
+    "title": "Unpatched web server",
+    "asset": "Public web server",
+    "category": "Software",
+    "likelihood": 5,
+    "impact": 5,
+    "mitigation": "Test available updates, schedule maintenance, and patch the server.",
+    "status": "Open"
+  },
+  {
+    "risk_id": "demo-002",
+    "title": "Missing multifactor authentication",
+    "asset": "Employee accounts",
+    "category": "Access control",
+    "likelihood": 4,
+    "impact": 4,
+    "mitigation": "Enable MFA for employee accounts and verify enrollment.",
+    "status": "In progress"
+  },
+  {
+    "risk_id": "demo-003",
+    "title": "Unverified backup recovery",
+    "asset": "File database",
+    "category": "Data protection",
+    "likelihood": 3,
+    "impact": 4,
+    "mitigation": "Perform a test restoration and document recovery results.",
+    "status": "Open"
+  },
+  {
+    "risk_id": "demo-004",
+    "title": "Overly broad firewall rule",
+    "asset": "Office network",
+    "category": "Network security",
+    "likelihood": 3,
+    "impact": 3,
+    "mitigation": "Review the business need and restrict traffic to approved services.",
+    "status": "In progress"
+  },
+  {
+    "risk_id": "demo-005",
+    "title": "Unused visitor badge",
+    "asset": "Office entrance",
+    "category": "Physical security",
+    "likelihood": 2,
+    "impact": 2,
+    "mitigation": "Deactivate the unused badge and review visitor access records.",
+    "status": "Mitigated"
+  }
+]
